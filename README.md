@@ -48,6 +48,7 @@
 - Luddens
 - lush
 - luster (Australian way of saying it - lustah)
+- lux
 - luxry
 - me ol'mucker
 - muk luks
