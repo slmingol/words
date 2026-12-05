@@ -54,6 +54,7 @@
 - me ol'mucker
 - muk luks
 - naturally essenced (La Croix Drink)
+- neo-noir
 - nervous
 - nougat
 - onomatopoeia
