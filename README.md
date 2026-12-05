@@ -44,6 +44,7 @@
 - hydroponic
 - illustrious
 - jambalaya
+- juniper jingle
 - lap of luxury
 - Luddens
 - lush
