@@ -55,6 +55,7 @@
 - muk luks
 - naturally essenced (La Croix Drink)
 - nervous
+- nougat
 - onomatopoeia
 - palindrome
 - pamplemousse (La Croix Drink)
