@@ -83,6 +83,7 @@
 - slow burn
 - snickersnee
 - sophisticated
+- spices chocolate & spruce tips (Starbucks xmas blend)
 - Sucrets
 - sustanance
 - thermaskin
